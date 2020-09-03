@@ -4,5 +4,5 @@ My SEC-335 Ethical Hacking Tech Journal
 [[Assignment 1-2: Passive Recon Tools]]
 
 ## Labs  
-
+[[Lab 1-2: Passive Recon Class Activity]]
 
