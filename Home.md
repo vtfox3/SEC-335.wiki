@@ -1,6 +1,6 @@
 My SEC-335 Ethical Hacking Tech Journal  
   
-# Homeworks  
+# Assignments  
 
 
 # Labs  
