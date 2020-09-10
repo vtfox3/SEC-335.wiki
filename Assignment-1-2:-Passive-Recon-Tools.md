@@ -1,1 +1,1 @@
-This lab focussed on finding as much information on a company of our choice, using a couple of different tools in kali linux. One of the tools, *[theHarvester]* 
+This lab focussed on finding as much information on a company of our choice, using a couple of different tools in kali linux. One of the tools, *[[theHarvester]]* 
