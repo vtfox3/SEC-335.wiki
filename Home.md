@@ -5,4 +5,5 @@ My SEC-335 Ethical Hacking Tech Journal
 
 ## Labs  
 [[Lab 1-2: Passive Recon Class Activity]]
+[[Lab 2-1 NMAP Capture Class Activity]]
 
