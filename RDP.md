@@ -1,0 +1,2 @@
+On VMware horizon, log in and press the windows button, type "RDP" -- choose a desktop name from "lab layouts" page and enter it into the login field  
+ex: "skiffxxx-xx.cyber.local" and enter login credentials
