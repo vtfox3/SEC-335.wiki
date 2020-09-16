@@ -1,5 +1,5 @@
 
-Make sure Wireshark is open and monitoring the same connection as your kali machine.  
+# Make sure Wireshark is open and monitoring the same connection as your kali machine.  
 On a kali box use  _fping -c (number of packets) -g (generates list of hosts) [ip address of server]_  
 ---
 Default nmap scan:  
