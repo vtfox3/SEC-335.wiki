@@ -1,4 +1,4 @@
-# List of scan types used:  
+## List of scan types used:  
 1. Nmap -sT -tcp scan  
 2. Nmap -sA -ack scan  
 3. Nmap -sF -fin scan  
