@@ -2,5 +2,5 @@ On VMware horizon, log in and press the windows button, type "RDP" -- choose a d
 ex: "skiffxxx-xx.cyber.local"  
 "Show options" -- first.last@cyber.local  
 next popup will be "enter your credentials" and choose "more choices" -- "use a different account"  
-usr: first.last  
+usr: first.last@cyber.local  
 pwd: xxxx  
