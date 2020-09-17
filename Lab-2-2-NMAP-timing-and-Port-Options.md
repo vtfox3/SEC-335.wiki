@@ -9,6 +9,14 @@
  
 ---
 
+_Nmap -iL_ allows you to create a list of IPs using your text editor of choice and import them and be run with Nmap.  
+Steps:  
+1. Create a file (_vi [filename]_)
+2. Add target IPs to that file
+3. _nmap -iL *filename*_
+
+---
+
 _Nmap -o_ is a os fingerprint test
 
 ---
