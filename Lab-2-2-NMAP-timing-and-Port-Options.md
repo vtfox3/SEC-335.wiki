@@ -18,7 +18,11 @@ Steps:
 
 ---
 
-_Nmap -o_ is a os fingerprint test
+OS Scan:
+_Nmap -O_ will call for a fingerprint test on the operating system.  
+--osscan-limit will narrow search to promising targets only  
+--max-os-tries will allow you to customize the number of attempts nmap takes at detecting the operating system, anything less than 4 will shorten scan time.  
+
 
 ---
 
