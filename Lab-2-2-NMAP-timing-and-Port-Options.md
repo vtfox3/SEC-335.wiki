@@ -23,6 +23,7 @@ _Nmap -O_ will call for a fingerprint test on the operating system.
 --osscan-limit will narrow search to promising targets only  
 --max-os-tries will allow you to customize the number of attempts nmap takes at detecting the operating system, anything less than 4 will shorten scan time.  
 
-
 ---
 
+_nmap -sV_ shows service / version information  
+-p allows user to specify specific ports, lists of ports separated by commas, or ranges of ports using a hyphen  
