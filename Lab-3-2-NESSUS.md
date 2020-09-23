@@ -3,5 +3,12 @@
 2. In browser, _https://localhost:8834_  
 ---
 ## Making Policies:  
-In the left-hand tool bar, select "Policies", in the top right choose "New Policy", then "Advanced Scan"  
-Under "Discovery" (again on the left tool bar), select "host discovery" and uncheck "Test local nessus host"  
+1. In the left-hand tool bar, select "Policies", in the top right choose "New Policy", then "Advanced Scan"  
+2. Under "Discovery" (again on the left tool bar), select "host discovery" and uncheck "Test local nessus host"  
+3. Choose "Plugins" tab and uncheck every single Local Security Check plugin
+4. Save policy
+---
+## Scanning:
+1. Under "Scans", choose New Scan and select User Defined Policy, choosing your custom scan policy
+2. Input specific targets or entire networks you wish to scan under the target section
+3. Launch the scan, it will take some time
