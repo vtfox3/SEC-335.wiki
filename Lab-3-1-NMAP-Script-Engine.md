@@ -1,5 +1,7 @@
 ## Syntax:  
+
 nmap --script=[script] [ip] [any other parameters]  
+
 ---
 ## Useful nmap scrip commands for vulnerability testing:
 1. _discovery_: tries to find out more about the network by looking for SNMP devices and querying  
