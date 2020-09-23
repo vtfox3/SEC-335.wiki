@@ -12,3 +12,8 @@
 1. Under "Scans", choose New Scan and select User Defined Policy, choosing your custom scan policy
 2. Input specific targets or entire networks you wish to scan under the target section
 3. Launch the scan, it will take some time
+---
+## Filtering Results:
+1. When the scan is complete, choose the Vulnerabilities tab
+2. Select the Filter option, to filter by vulnerability severity, choose the dropdown that says "all" and change to "any"
+3. Select parameters you wish to filter to
