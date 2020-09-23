@@ -1,4 +1,4 @@
-## Syntax:
+## Syntax:  
 nmap --script=[script] [ip] [any other parameters]
 ---
 ## Useful nmap scrip commands for vulnerability testing:
