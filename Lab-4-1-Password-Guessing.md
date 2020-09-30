@@ -23,4 +23,5 @@ Every one of the switches used disables the "mangles" in order to slim down the 
 ---  
 
 ## Medusa:
-Medusa is used for password guessing
+Medusa is used for password guessing  
+Make sure to include -M (module) you want to use: ex http, ssh, etc. Use nmap on the ip you're targeting in order to find open ports 
