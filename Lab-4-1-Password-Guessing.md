@@ -23,3 +23,4 @@ Every one of the switches used disables the "mangles" in order to slim down the 
 ---  
 
 ## Medusa:
+Medusa is used for password guessing
