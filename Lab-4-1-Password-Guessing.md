@@ -18,3 +18,4 @@ Command used:
 ```
 Rsmangler -x 12 -, 10 --file prof-name_5wrd_list.txt --output prof-name.rsmangler.tsxt -c -d -r -p -r -t -l -s -e -i --punctuation -C --pna --pnb --force --space --allow-duplicates
 ```
+Every one of the switches used disables the "mangles" in order to slim down the list produced.
