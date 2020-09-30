@@ -10,3 +10,7 @@ Check out the man page for info on how to use cewl.
 --with-numbers will extend the filter range to include numbers as well.  
 -e includes email addresses found
 
+---
+
+## RSMANGLER  
+
