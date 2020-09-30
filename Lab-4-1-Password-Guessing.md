@@ -5,4 +5,5 @@ CEWL is a custom wordlist generator that crawls websites and creates wordlists b
 ---  
 
 ## CEWL tips:  
+Check out the man page for info on how to use cewl.  
 
