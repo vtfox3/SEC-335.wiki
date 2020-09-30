@@ -12,5 +12,8 @@ Check out the man page for info on how to use cewl.
 
 ---
 
-## RSMANGLER  
-
+## RSMANGLER:  
+Using the text we found using cewl, create a new text file containing five of the most prominent words (prof-name_5wrd_list.txt)  
+```
+Rsmangler -x 12 -, 10 --file prof-name_5wrd_list.txt --output prof-name.rsmangler.tsxt -c -d -r -p -r -t -l -s -e -i --punctuation -C --pna --pnb --force --space --allow-duplicates
+```
