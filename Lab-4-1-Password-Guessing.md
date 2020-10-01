@@ -27,3 +27,5 @@ Every one of the switches used disables the "mangles" in order to slim down the 
 * Make sure to include -M (module) you want to use: ex http, ssh, etc. Use nmap on the ip you're targeting in order to find open ports  
  --- 
 * Hydra is a very fast network login cracker  
+Syntax:  
+hydra -l [username] -P [pasword file] ssh://xxx.xxx.xxx.xxx -V -t 8
