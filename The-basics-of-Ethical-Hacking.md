@@ -1,3 +1,7 @@
+### Penetration testing vs. Vulnerability Assessment:  
+1. Penetration testing:
+  *  Identifies and exploits vulnerabilities
+  *  Used to properly identify and *fix* vulnerabilities 
 ### Penetration Testing definition:
 _Ethical Hacking/ Penetration testing a legal, authorized attempt to exploit and access computer systems and bring to light the vulnerabilities that enabled the hacker to do so in hopes of making the system more secure._ 
 ### Penetration testing: 
