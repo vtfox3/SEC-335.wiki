@@ -28,4 +28,6 @@ Every one of the switches used disables the "mangles" in order to slim down the 
  --- 
 * Hydra is a very fast network login cracker  
 Syntax:  
+```
 hydra -l [username] -P [pasword file] ssh://xxx.xxx.xxx.xxx -V -t 8
+```
