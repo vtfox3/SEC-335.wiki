@@ -1,0 +1,1 @@
+Generally, Black Hat hackers are motivated by money, revenge, exposing wrongdoing, or as a means of entertainment.
