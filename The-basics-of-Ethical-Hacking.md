@@ -13,3 +13,7 @@ _Ethical Hacking/ Penetration testing a legal, authorized attempt to exploit and
 ### Penetration testing: 
 * There are 2 main types of Penetration tests, consisting of [[Black-box]] and [[White-box]] tests.  
 * [[Motivation]], [[Authorization]], and [[Intent]] separate White Hat and Black Hat hackers.  
+
+---
+
+### Rules of Engagement (ROE) for Pen Testers
