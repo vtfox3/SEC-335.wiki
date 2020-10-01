@@ -1,0 +1,1 @@
+White hat hackers are motivated with the intent to secure vulnerabilities and exploits responsibly under contract with an employer.
