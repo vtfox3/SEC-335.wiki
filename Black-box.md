@@ -1,0 +1,1 @@
+Black-box testing is when the tester has no inside knowledge of the target systems, with the goal being to simulate real-world external hacking/ cyber warfare.
