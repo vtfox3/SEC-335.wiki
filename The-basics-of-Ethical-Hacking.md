@@ -1,4 +1,4 @@
 ### Penetration Testing definition:
 _Ethical Hacking/ Penetration testing a legal, authorized attempt to exploit and access computer systems and bring to light the vulnerabilities that enabled the hacker to do so in hopes of making the system more secure._  
 #### There are 2 main types of Penetration tests, consisting of [[Black-box]] and [[White-box]] tests.  
-### [[Motivation]], [[Authorization]], and [[Intent]] separate White Hat and Black Hat hackers.  
+#### [[Motivation]], [[Authorization]], and [[Intent]] separate White Hat and Black Hat hackers.  
