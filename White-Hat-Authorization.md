@@ -1,0 +1,1 @@
+White hat hackers are required to sign a legally binding contract with the company they are attempting to breach, detailing the parameters of their work. This gives them the authorization to do anything within the set parameters defined by the contract in order to exploit vulnerabilities.
