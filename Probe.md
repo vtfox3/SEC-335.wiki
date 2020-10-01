@@ -1,0 +1,1 @@
+After targets are identified, probing is done to try to find vulnerabilities in those targets in order to exploit them. Note: vulnerabilities are not exploited in this step.
