@@ -1,0 +1,1 @@
+Black hats have no legal authorization to exploit the vulnerabilities they attempt to exploit, hence making their actions illegal.
