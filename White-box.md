@@ -1,0 +1,1 @@
+In a white box test, the tester generally has knowledge of the target system, working closely with the system admins in order to conduct their tests.
