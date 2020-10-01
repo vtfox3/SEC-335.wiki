@@ -52,4 +52,6 @@ Passive Recon:
     * This allows you to determine whether a host is up/ and - or connected to the network correctly. 
     * Ping sweeps identify live hosts across an entire network.
   * Finding open ports using TCP/UDP port scans
+    * using NMAP will show all ports currently open on the system
+    * This is significantly slower than ICMP
   * Gather Firewall information
