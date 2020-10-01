@@ -34,3 +34,11 @@ Active Recon:
 Passive Recon:
 * Not interacting with the targets directly
 * Uses information from the internet
+
+---
+
+### Passive Recon Tools:
+1. Theharvester
+2. Netcraft
+3. Metagoofil
+[[]] -- Info on how to use these three tools
