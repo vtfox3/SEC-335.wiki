@@ -1,2 +1,2 @@
-[[Black Hat]]  
-[[White Hat]]
+[[Black Hat Motivation]]  
+[[White Hat Motivation]]
