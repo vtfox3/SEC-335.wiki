@@ -1,5 +1,5 @@
-### Penetration testing vs. Vulnerability Assessment:  
-1. Penetration testing:
+### Penetration Testing vs. Vulnerability Assessment:  
+#### 1. Penetration testing:
   *  Identifies and exploits vulnerabilities
   *  Used to properly identify and *fix* vulnerabilities 
 ### Penetration Testing definition:
