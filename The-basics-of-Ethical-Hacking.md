@@ -30,7 +30,8 @@ Both the PT and the Organization sign a contract clearly stating the boundaries 
 
 ### Active vs Passive Recon
 Active Recon:
-* Interacting directly with targets
+* Interacting directly with targets  
+
 Passive Recon:
 * Not interacting with the targets directly
 * Uses information from the internet
