@@ -25,3 +25,12 @@ Both the PT and the Organization sign a contract clearly stating the boundaries 
 1. [[Reconnaissance]]
 2. [[Probe]]
 3. [[Exploit]]
+
+---
+
+### Active vs Passive Recon
+Active Recon:
+* Interacting directly with targets
+Passive Recon:
+* Not interacting with the targets directly
+* Uses information from the internet
