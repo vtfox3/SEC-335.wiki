@@ -58,3 +58,4 @@ Passive Recon:
     * [[NMAP SYN Scan]]
     * [[Other NMAP Scan types]]
   * Gather Firewall information
+
