@@ -58,4 +58,4 @@ Passive Recon:
     * [[NMAP SYN Scan]]
     * [[Other NMAP Scan types]]
   * Gather Firewall information
-### How to use NMAP: [[Lab 2 2 NMAP timing and Port Options]]
+### How to use NMAP: [[Lab 3 1 NMAP Script Engine]] + [[Lab 2 2 NMAP timing and Port Options]]
