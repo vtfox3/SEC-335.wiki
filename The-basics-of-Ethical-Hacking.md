@@ -42,3 +42,9 @@ Passive Recon:
 2. Netcraft
 3. Metagoofil  
 [[Assignment 1-2: Passive Recon Tools]] -- Info on how to use these three tools
+
+---
+
+### Scanning Goals:
+* Searching for systems and applications to target during the probe phase of the Pen-Test Method
+  * Find live hosts on network (try pinging [ICMP] or TCP/UDP scans) 
