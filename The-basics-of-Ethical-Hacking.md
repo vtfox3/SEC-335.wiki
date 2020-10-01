@@ -49,5 +49,7 @@ Passive Recon:
 * Searching for systems and applications to target during the probe phase of the Pen-Test Method
   * Find live hosts on the network (try pinging [ICMP] or TCP/UDP scans) 
     * Pinging uses the Internet Control Message Protocol 
+    * This allows you to determine whether a host is up/ and - or connected to the network correctly. 
+    * Ping sweeps identify live hosts across an entire network.
   * Finding open ports using TCP/UDP port scans
   * Gather Firewall information
