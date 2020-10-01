@@ -16,4 +16,6 @@ _Ethical Hacking/ Penetration testing a legal, authorized attempt to exploit and
 
 ---
 
-### Rules of Engagement (ROE) for Pen Testers
+### Rules of Engagement (ROE) for Pen Testers  
+Both the PT and the Organization sign a contract clearly stating the boundaries of the test, and the organization will closely monitor the test in order to ensure the safety of the tester and its employees.
+
