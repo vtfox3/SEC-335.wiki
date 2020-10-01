@@ -1,0 +1,1 @@
+White hat hackers intend to make the company/employer they are working for more secure.
