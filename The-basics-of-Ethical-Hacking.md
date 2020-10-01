@@ -40,5 +40,5 @@ Passive Recon:
 ### Passive Recon Tools:
 1. Theharvester
 2. Netcraft
-3. Metagoofil
+3. Metagoofil  
 [[Assignment 1-2: Passive Recon Tools]] -- Info on how to use these three tools
