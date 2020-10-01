@@ -54,4 +54,7 @@ Passive Recon:
   * Finding open ports using TCP/UDP port scans
     * using NMAP will show all ports currently open on the system
     * This is significantly slower than ICMP
+    * [[NMAP Default Scan]]
+    * [[NMAP SYN Scan]]
+    * [[Other NMAP Scan types]]
   * Gather Firewall information
