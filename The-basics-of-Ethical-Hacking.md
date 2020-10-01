@@ -47,4 +47,6 @@ Passive Recon:
 
 ### Scanning Goals:
 * Searching for systems and applications to target during the probe phase of the Pen-Test Method
-  * Find live hosts on network (try pinging [ICMP] or TCP/UDP scans) 
+  * Find live hosts on the network (try pinging [ICMP] or TCP/UDP scans) 
+  * Finding open ports using TCP/UDP port scans
+  * Gather Firewall information
