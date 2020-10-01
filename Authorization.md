@@ -1,2 +1,2 @@
-[[Black Hat Authorization]]
+[[Black Hat Authorization]]  
 [[White Hat Authorization]]
