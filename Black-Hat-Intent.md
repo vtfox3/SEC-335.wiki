@@ -1,0 +1,1 @@
+Black hats generally have malicious intent towards others.
