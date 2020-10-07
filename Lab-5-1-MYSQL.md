@@ -45,4 +45,9 @@ SELECT LOAD_FILE('/filefolder/name');
 
 ## logging in with ssh
 
-from msfconsole, use the search function to find a ssh scanner (I went with auxiliary(scanner/ssh/ssh_login) for this project)
+from msfconsole, use the search function to find a ssh scanner (I went with _auxiliary(scanner/ssh/ssh_login)_ for this project)  
+Change any options necessary  
+run  
+To view current open sessions, use the _sessions_ command  
+To select an open connection: _sessions -i [session number]_  
+### SSH will not let you know it has connected, to check if it has, use ls, whoami, or id and it should print an output
