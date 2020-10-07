@@ -40,3 +40,9 @@ To view passwords accessible from root use
 ```
 SELECT LOAD_FILE('/filefolder/name');
 ```
+
+---
+
+## logging in with ssh
+
+from msfconsole, use the search function to find a ssh scanner (I went with auxiliary(scanner/ssh/ssh_login) for this project)
