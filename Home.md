@@ -16,3 +16,4 @@ My SEC-335 Ethical Hacking Tech Journal
 
 ## Notes
 [[The basics of Ethical Hacking]] 
+How to [[RDP]]
