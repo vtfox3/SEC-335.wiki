@@ -13,6 +13,8 @@ My SEC-335 Ethical Hacking Tech Journal
 [[Lab 4-1 Password Guessing]]  
 [[Lab 5-1 MYSQL]]  
 [[Lab 5-2 SAMBA]]  
+[[Lab 6-1 Code Injection]]  
+[[Lab 7-1 Pen Test Review]]
 
 ---
 
