@@ -1,5 +1,5 @@
 ## Getting started with Nessus:  
-1. Open Kali terminal:  student@kali:/$ _sudo etc/init.d/nessusd start_  (from root directory)
+1. Open Kali terminal:  ```student@kali:/$ _sudo etc/init.d/nessusd start_```  (from root directory)
 2. In browser, _https://localhost:8834_  
 ---
 ## Making Policies:  
