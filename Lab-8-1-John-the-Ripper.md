@@ -36,3 +36,7 @@ Once the /etc/shadow file and /etc/passwd files are on the kali machine, run joh
 ```
 sudo john shadow
 ```
+For help using john:
+```
+sudo john -help
+```
