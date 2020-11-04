@@ -12,4 +12,6 @@
 7. Database Assessment.
 ---
 ## Nessus:
-[[Lab 3 2 NESSUS]]
+Most used vulnerability scanner used to help reduce the risk of attack for physical, virtual, cloud, and mobile environments. 
+[[Lab 3 2 NESSUS]]  
+
