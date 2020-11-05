@@ -23,7 +23,7 @@ Most used vulnerability scanner used to help reduce the risk of attack for physi
 ---
 
 ## Vulnerability Assessment Challenges:
-When it comes to larger enterprises, vulnerability assessments become more difficult to 
+When it comes to larger enterprises, vulnerability assessments become more difficult to actually deal with the vulnerabilities that are discovered.
 
 ---
 
