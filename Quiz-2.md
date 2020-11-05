@@ -12,9 +12,10 @@
 7. Database Assessment.
 ---  
 ## Nessus:  
-
+  
 Most used vulnerability scanner used to help reduce the risk of attack for physical, virtual, cloud, and mobile environments.   
 [[Lab 3 2 NESSUS]]  
+
 ---  
 ## Remote vs. Credentialed Nessus Scan:
 * Remote scans are the default scan performed against outward-facing points on a network, targeting ports that are open due to applications or services running on the network. Look for vulnerabilities that can be exploited remotely.
