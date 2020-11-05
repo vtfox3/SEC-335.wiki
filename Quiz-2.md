@@ -23,3 +23,9 @@ Most used vulnerability scanner used to help reduce the risk of attack for physi
 ---
 ## Vulnerability Assessment Challenges:
 When it comes to larger enterprises, vulnerability assessments become more difficult to 
+---
+## Password-guessing goals:
+* See if you can get a few (even 1) username and password with minimal effort
+* Look for default and common passwords against account information you gathered in Recon and Scanning
+* Testing typically completed in hours/days
+
