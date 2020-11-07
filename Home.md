@@ -15,7 +15,8 @@ My SEC-335 Ethical Hacking Tech Journal
 [[Lab 5-2 SAMBA]]  
 [[Lab 6-1 Code Injection]]  
 [[Lab 7-1 Pen Test Review]]  
-[[Lab 8-1 John the Ripper]]
+[[Lab 8-1 John the Ripper]]  
+[[Lab 9-1: PHP Shell]]
 
 ---
 
